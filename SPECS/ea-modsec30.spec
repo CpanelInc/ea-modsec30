@@ -3,7 +3,7 @@
 
 Name: ea-modsec30
 Summary: libModSecurity v3.0
-Version: 3.0.17
+Version: 3.0.18
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4544 for more details
 %define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
@@ -150,6 +150,9 @@ exit 0
 /etc/cpanel/ea4/modsecurity.version
 
 %changelog
+* Mon Dec 14 2026 Cory McIntire <cory.mcintire@webpros.com> - 3.0.18-1
+- EA-13709: Update ea-modsec30 from v3.0.17 to v3.0.18
+
 * Thu Oct 15 2026 Cory McIntire <cory.mcintire@webpros.com> - 3.0.17-1
 - EA-13581: Update ea-modsec30 from v3.0.16 to v3.0.17 (CVE-2026-61812, CVE-2026-61813, CVE-2026-73856, CVE-2026-73857, CVE-2026-103932, CVE-2026-104259, CVE-2026-104269, GHSA-4j47-8qcr-jf59)
 
