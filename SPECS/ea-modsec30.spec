@@ -151,7 +151,7 @@ exit 0
 
 %changelog
 * Mon Dec 14 2026 Cory McIntire <cory.mcintire@webpros.com> - 3.0.18-1
-- EA-13709: Update ea-modsec30 from v3.0.17 to v3.0.18
+- EA-13709: Update ea-modsec30 from v3.0.17 to v3.0.18 (GHSA-2h3m-xwfc-8qw3, GHSA-367x-ppw2-2mrv, GHSA-36c5-qm92-2fc5, GHSA-67wx-88wj-22fj, GHSA-686g-x7hq-qvqf, GHSA-77pg-9cpm-6q99, GHSA-7hxp-rxw5-4wmh, GHSA-9346-fcqm-h4vp, GHSA-chwp-3pfw-qxhq, GHSA-j26w-g42c-6wqm, GHSA-j87m-vm3f-93p4, GHSA-p77v-w499-wwqp, GHSA-q794-hcfq-9599, GHSA-qf32-9h56-9jp3, GHSA-vgfq-qpqm-wp66, GHSA-vpmv-338m-22vx, GHSA-w9w4-g8f2-6x2w, GHSA-xf4x-wc54-3v5x)
 
 * Thu Oct 15 2026 Cory McIntire <cory.mcintire@webpros.com> - 3.0.17-1
 - EA-13581: Update ea-modsec30 from v3.0.16 to v3.0.17 (CVE-2026-61812, CVE-2026-61813, CVE-2026-73856, CVE-2026-73857, CVE-2026-103932, CVE-2026-104259, CVE-2026-104269, GHSA-4j47-8qcr-jf59)
