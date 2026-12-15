@@ -1,6 +1,17 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Cory McIntire <cory.mcintire@webpros.com>
+Date: Mon, 14 Dec 2026 10:09:37 -0600
+Subject: [PATCH] 0001-Force-chmod-01733-for-audit-log-directory-creation
+
+---
+ src/audit_log/writer/parallel.cc | 26 ++++++++++++++++++++++++++
+ 1 file changed, 26 insertions(+)
+
+diff --git a/src/audit_log/writer/parallel.cc b/src/audit_log/writer/parallel.cc
+index fdbc3f0..5d407b1 100644
 --- a/src/audit_log/writer/parallel.cc
 +++ b/src/audit_log/writer/parallel.cc
-@@ -137,6 +137,26 @@
+@@ -137,6 +137,26 @@ bool Parallel::write(Transaction *transaction, int parts, std::string *error) {
      if (ret == false) {
          return false;
      }
@@ -27,7 +38,7 @@
      ret = utils::createDir((logPath +
          logFilePath(&transaction->m_timeStamp, YearMonthDayDirectory
              | YearMonthDayAndTimeDirectory)).c_str(),
-@@ -145,6 +165,12 @@
+@@ -145,6 +165,12 @@ bool Parallel::write(Transaction *transaction, int parts, std::string *error) {
      if (ret == false) {
          return false;
      }
@@ -37,6 +48,6 @@
 +        logFilePath(&transaction->m_timeStamp, YearMonthDayDirectory
 +            | YearMonthDayAndTimeDirectory)).c_str(),
 +        m_audit->getDirectoryPermission());
-
+ 
      fd = open(fileName.c_str(), O_CREAT | O_WRONLY | O_APPEND,
          m_audit->getFilePermission());
