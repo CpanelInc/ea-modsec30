@@ -3,7 +3,7 @@
 
 Name: ea-modsec30
 Summary: libModSecurity v3.0
-Version: 3.0.18
+Version: 3.0.19
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4544 for more details
 %define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
@@ -150,6 +150,9 @@ exit 0
 /etc/cpanel/ea4/modsecurity.version
 
 %changelog
+* Tue Dec 22 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 3.0.19-1
+- EA-13719: Update ea-modsec30 from v3.0.18 to v3.0.19
+
 * Mon Dec 14 2026 Cory McIntire <cory.mcintire@webpros.com> - 3.0.18-1
 - EA-13709: Update ea-modsec30 from v3.0.17 to v3.0.18 (GHSA-2h3m-xwfc-8qw3, GHSA-367x-ppw2-2mrv, GHSA-36c5-qm92-2fc5, GHSA-67wx-88wj-22fj, GHSA-686g-x7hq-qvqf, GHSA-77pg-9cpm-6q99, GHSA-7hxp-rxw5-4wmh, GHSA-9346-fcqm-h4vp, GHSA-chwp-3pfw-qxhq, GHSA-j26w-g42c-6wqm, GHSA-j87m-vm3f-93p4, GHSA-p77v-w499-wwqp, GHSA-q794-hcfq-9599, GHSA-qf32-9h56-9jp3, GHSA-vgfq-qpqm-wp66, GHSA-vpmv-338m-22vx, GHSA-w9w4-g8f2-6x2w, GHSA-xf4x-wc54-3v5x)
 
